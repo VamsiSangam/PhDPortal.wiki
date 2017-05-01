@@ -1,4 +1,8 @@
 - [Home](https://github.com/VamsiSangam/PhDPortal/wiki)
 - Views
+  - [views.py](https://github.com/VamsiSangam/PhDPortal/wiki/views.py)
   - [student_views.py](https://github.com/VamsiSangam/PhDPortal/wiki/student_views.py)
+  - [guide_views.py](https://github.com/VamsiSangam/PhDPortal/wiki/guide_views.py)
   - [director_views.py](https://github.com/VamsiSangam/PhDPortal/wiki/director_views.py)
+  - [referee_views.py](https://github.com/VamsiSangam/PhDPortal/wiki/referee_views.py)
+  - [admin_views.py](https://github.com/VamsiSangam/PhDPortal/wiki/admin_views.py)
