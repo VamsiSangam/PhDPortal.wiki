@@ -1,0 +1,1 @@
+Welcome to the PhDPortal wiki! This wiki is meant to be a manual for programmer's who want to use the application. Get started by clicking on a link in the sidebar!
