@@ -191,6 +191,7 @@ def guide_send_panel_to_admin(request):
   1. Query for all thesis under a guide.
   2. For each thesis retrieve the status.
 
+``` python
 @login_required
 def guide_save_panel_members(request):
 ```
