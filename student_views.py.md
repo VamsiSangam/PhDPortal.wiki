@@ -1,5 +1,3 @@
-This is the documentation for each method in `student_views.py` file.
-
 ```python
 def send_notification_to_guides(user, message):
 ```
