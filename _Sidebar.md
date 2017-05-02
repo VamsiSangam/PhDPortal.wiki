@@ -1,5 +1,5 @@
 - [Home](https://github.com/VamsiSangam/PhDPortal/wiki)
-- Views
+- [Views](https://github.com/VamsiSangam/PhDPortal/wiki/Views)
   - [views.py](https://github.com/VamsiSangam/PhDPortal/wiki/views.py)
   - [student_views.py](https://github.com/VamsiSangam/PhDPortal/wiki/student_views.py)
   - [guide_views.py](https://github.com/VamsiSangam/PhDPortal/wiki/guide_views.py)
