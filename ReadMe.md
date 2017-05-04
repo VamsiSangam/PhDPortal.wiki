@@ -47,7 +47,7 @@ Everything is installed through the **requirements.txt** file.
   This can be downloaded from [Website](https://miktex.org/download)
 
 To learn more about getting celery worked, go through [blog](https://realpython.com/blog/python/asynchronous-tasks-with-django-and-celery/) .
-This explains how to **install redis** and test its **existence in the system** and how to **start Celery **used commands like
+This explains how to **install redis** and test its **existence in the system** and how to **Start Celery** used commands like
 * **_celery -A APPNAME worker -l info_**
 * **_celery -A APPNAME beat -l info_**
 
