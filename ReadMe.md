@@ -36,7 +36,7 @@ They are:
 * Report lab --> Not required, used latex instead of this.
 Everything is installed through the **requirements.txt** file.
 
-**## All the setup tools used for the development of the project are given below:**
+## All the setup tools used for the development of the project are given below:
 
 * **Python-3.4 or Python-3.6**
   This can be downloaded from [Website](https://www.python.org/downloads/)
@@ -55,7 +55,7 @@ And also gives details about the necessary commands to include in the **settings
 Note: Please go through this [blog](https://realpython.com/blog/python/asynchronous-tasks-with-django-and-celery/) follow the instructions carefully. One must go through that [blog](https://realpython.com/blog/python/asynchronous-tasks-with-django-and-celery/) in order to get how exactly the celery works.
 
 ## Few problems faced:
-During installing the crytography library, an error occurred.And we solved it using a command line _**python -m pip install -U pip**_ .
+During installing the cryptography library, an error occurred.And we solved it using a command line _**python -m pip install -U pip**_ .
 
 That is just to update the existing pip. Follow the  [link](http://stackoverflow.com/questions/22073516/failed-to-install-python-cryptography-package-with-pip-and-setup-py) for more details 
 
