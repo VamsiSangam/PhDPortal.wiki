@@ -1,6 +1,6 @@
 # Readme for Installation of Libraries and Setup Files.
 
-All the libraries used for the development of the project are listed in the **requirements.txt** file
+## All the libraries used for the development of the project are listed in the **requirements.txt** file
 
 They are:
 1. django==1.9
@@ -14,7 +14,7 @@ They are:
 9. cryptography
 10. pyenchant
 
-**How to Install?**
+## **How to Install?**
 * Since we worked on visual studio 2015, we just need to install the **requirements.txt** file,in order to get all these libraries installed in the virtual environment created.
 
 * Or, one can install these through **command line** using commands.
@@ -36,7 +36,7 @@ They are:
 * Report lab --> Not required, used latex instead of this.
 Everything is installed through the **requirements.txt** file.
 
-All the setup tools used for the development of the project are given below:
+**## All the setup tools used for the development of the project are given below:**
 
 * **Python-3.4 or Python-3.6**
   This can be downloaded from [Website](https://www.python.org/downloads/)
