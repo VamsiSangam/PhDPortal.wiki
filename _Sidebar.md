@@ -6,3 +6,4 @@
   - [director_views.py](https://github.com/VamsiSangam/PhDPortal/wiki/director_views.py)
   - [referee_views.py](https://github.com/VamsiSangam/PhDPortal/wiki/referee_views.py)
   - [admin_views.py](https://github.com/VamsiSangam/PhDPortal/wiki/admin_views.py)
+  - [README](https://github.com/VamsiSangam/PhDPortal/wiki/ReadMe)
