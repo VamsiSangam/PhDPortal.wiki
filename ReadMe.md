@@ -50,6 +50,7 @@ To learn more about getting celery worked, go through [blog](https://realpython.
 This explains how to **install redis** and test its **existence in the system** and how to **start Celery **used commands like
 * **_celery -A APPNAME worker -l info_**
 * **_celery -A APPNAME beat -l info_**
+
 And also gives details about the necessary commands to include in the **settings.py** file. 
 Note: Please go through this [blog](https://realpython.com/blog/python/asynchronous-tasks-with-django-and-celery/) follow the instructions carefully. One must go through that [blog](https://realpython.com/blog/python/asynchronous-tasks-with-django-and-celery/) in order to get how exactly the celery works.
 
