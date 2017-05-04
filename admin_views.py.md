@@ -7,7 +7,7 @@ def send_notification_to_all_guides(sender, thesis, message):
 - returns
   1. `layout_data` - `list`, data about user
   2. `unread_notifications_count` - `int`, count of unread notifications
-- Write a short sentence about what the method does. 
+- This method sends the notifications to all the guides and co-guides of that particular thesis with a message which will be given as a parameters. 
 - Control flow -
   1. Query for all thesis under a guide.
   2. For each thesis retrieve the status.
@@ -22,7 +22,7 @@ def admin_add_referee(request):
 - returns
   1. `layout_data` - `list`, data about user
   2. `unread_notifications_count` - `int`, count of unread notifications
-- Write a short sentence about what the method does. 
+- This method is used to populate the referees in the database. 
 - Control flow -
   1. Query for all thesis under a guide.
   2. For each thesis retrieve the status.
@@ -37,7 +37,7 @@ def admin_approve_referee(request):
 - returns
   1. `layout_data` - `list`, data about user
   2. `unread_notifications_count` - `int`, count of unread notifications
-- Write a short sentence about what the method does. 
+- This method approves the referees which are suggested by guides and populate them in the referee database.. 
 - Control flow -
   1. Query for all thesis under a guide.
   2. For each thesis retrieve the status.
