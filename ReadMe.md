@@ -30,10 +30,10 @@ They are:
 * redis == 2.10.3
 * pytz == 2016.10 (latest version).
 * celery == 3.1.18
-* pyenchant == 1.6.8 (latest version).
+* pyenchant == 1.6.8 (latest version), _used to check the spellings of the input text._
 * cryptography >= 1.8.1
-* Selenium (latest version) --> Optional, we used this for testing purposes.
-* Report lab --> Not required, used latex instead of this.
+* Selenium (latest version) --> **Optional**, we used this for testing purposes.
+* Report lab --> **Not required**, used latex instead of this.
 Everything is installed through the **requirements.txt** file.
 
 ## All the setup tools used for the development of the project are given below:
