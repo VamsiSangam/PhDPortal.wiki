@@ -18,9 +18,9 @@ They are:
 * Since we worked on visual studio 2015, we just need to install the **requirements.txt** file,in order to get all these libraries installed in the virtual environment created.
 
 * Or, one can install these through **command line** using commands.
-* For example **pip install django**  --> By doing this the latest version of the django gets installed.
+* For example **_pip install django_**  --> By doing this the latest version of the django gets installed.
 
-* But if you want to install the specified version the command line looks like  **pip install django==1.9**
+* But if you want to install the specified version the command line looks like  **_pip install django==1.9_**
 * Then the django, 1.9 version gets installed in our environment.
 
 **Specified Versions used**
@@ -48,8 +48,8 @@ Everything is installed through the **requirements.txt** file.
 
 To learn more about getting celery worked, go through [blog](https://realpython.com/blog/python/asynchronous-tasks-with-django-and-celery/) .
 This explains how to **install redis** and test its **existence in the system** and how to **start Celery **used commands like
-* celery -A APPNAME worker -l info
-* celery -A APPNAME beat -l info
+* _celery -A APPNAME worker -l info_
+_* celery -A APPNAME beat -l info_
 And also gives details about the necessary commands to include in the **settings.py** file. 
 Note: Please go through this [blog](https://realpython.com/blog/python/asynchronous-tasks-with-django-and-celery/) follow the instructions carefully. One must go through that [blog](https://realpython.com/blog/python/asynchronous-tasks-with-django-and-celery/) in order to get how exactly the celery works.
 
