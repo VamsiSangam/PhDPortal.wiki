@@ -54,6 +54,8 @@ And also gives details about the necessary commands to include in the **settings
 Note: Please go through this [blog](https://realpython.com/blog/python/asynchronous-tasks-with-django-and-celery/) follow the instructions carefully. One must go through that [blog](https://realpython.com/blog/python/asynchronous-tasks-with-django-and-celery/) in order to get how exactly the celery works.
 
 ## Few problems faced:
-During installing the crytography library, an error occurred.And we solved it using a command line _**python -m pip install -U pip**_ . That is just to update the existing pip. Follow the  [link](http://stackoverflow.com/questions/22073516/failed-to-install-python-cryptography-package-with-pip-and-setup-py) for more details 
+During installing the crytography library, an error occurred.And we solved it using a command line _**python -m pip install -U pip**_ .
+
+That is just to update the existing pip. Follow the  [link](http://stackoverflow.com/questions/22073516/failed-to-install-python-cryptography-package-with-pip-and-setup-py) for more details 
 
 Finally, we thank [Stack Overflow](http://stackoverflow.com) for helping us to solve all our problems during the development of the project. And we also suggest the developers using the source code can use StackOverflow to get their problems solved.
