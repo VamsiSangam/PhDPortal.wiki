@@ -88,21 +88,6 @@ def referee_synopsis_approval(request):
 
 ```python
 @login_required
-def guide_unevaluated_thesis(request):
-```
-
-- `user` - `User` model object.
-- `message` - `String` object.
-- returns
-  1. `layout_data` - `list`, data about user
-  2. `unread_notifications_count` - `int`, count of unread notifications
-- Write a short sentence about what the method does. 
-- Control flow -
-  1. Query for all thesis under a guide.
-  2. For each thesis retrieve the status.
-
-```python
-@login_required
 def referee_evaluate_thesis(request):
 ```
 
@@ -111,7 +96,7 @@ def referee_evaluate_thesis(request):
 - returns
   1. `layout_data` - `list`, data about user
   2. `unread_notifications_count` - `int`, count of unread notifications
-- Write a short sentence about what the method does. 
+- This method retrieves all the information of the thesis that need to be evaluated by the referee and renders the page for the referee to evaluate the Ph.D. thesis. 
 - Control flow -
   1. Query for all thesis under a guide.
   2. For each thesis retrieve the status.
@@ -125,7 +110,7 @@ def text_escape(s):
 - returns
   1. `layout_data` - `list`, data about user
   2. `unread_notifications_count` - `int`, count of unread notifications
-- Write a short sentence about what the method does. 
+- This method escapes the characters of the string 's' which is given as a parameter because these characters may invokes an alternative interpretation. 
 - Control flow -
   1. Query for all thesis under a guide.
   2. For each thesis retrieve the status.
@@ -140,7 +125,7 @@ def referee_thesis_approval(request):
 - returns
   1. `layout_data` - `list`, data about user
   2. `unread_notifications_count` - `int`, count of unread notifications
-- Write a short sentence about what the method does. 
+- This method retrieves all the responses of the user(referee's) and convert it into a pdf in a pre-defined format using latex and returns the file (pdf). 
 - Control flow -
   1. Query for all thesis under a guide.
   2. For each thesis retrieve the status.
@@ -155,7 +140,7 @@ def referee_report_upload(request):
 - returns
   1. `layout_data` - `list`, data about user
   2. `unread_notifications_count` - `int`, count of unread notifications
-- Write a short sentence about what the method does. 
+- This method receives the file and stores them at a static place and change the status of the thesis accordingly. 
 - Control flow -
   1. Query for all thesis under a guide.
   2. For each thesis retrieve the status.
@@ -170,7 +155,7 @@ def downloads(request):
 - returns
   1. `layout_data` - `list`, data about user
   2. `unread_notifications_count` - `int`, count of unread notifications
-- Write a short sentence about what the method does. 
+- This method just renders the page to download official documents of IIIT-Allahabad. 
 - Control flow -
   1. Query for all thesis under a guide.
   2. For each thesis retrieve the status.
@@ -185,7 +170,7 @@ def referee_help_procedure(request):
 - returns
   1. `layout_data` - `list`, data about user
   2. `unread_notifications_count` - `int`, count of unread notifications
-- Write a short sentence about what the method does. 
+- This method renders the page for procedure help. 
 - Control flow -
   1. Query for all thesis under a guide.
   2. For each thesis retrieve the status.
@@ -200,7 +185,7 @@ def referee_help_contacts(request):
 - returns
   1. `layout_data` - `list`, data about user
   2. `unread_notifications_count` - `int`, count of unread notifications
-- Write a short sentence about what the method does. 
+- This method renders the page for contact help. 
 - Control flow -
   1. Query for all thesis under a guide.
   2. For each thesis retrieve the status.
