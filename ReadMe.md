@@ -59,4 +59,8 @@ During installing the cryptography library, an error occurred.And we solved it u
 
 That is just to update the existing pip. Follow the  [link](http://stackoverflow.com/questions/22073516/failed-to-install-python-cryptography-package-with-pip-and-setup-py) for more details 
 
+## Inserting IEEE Keywords
+As said by Pavan sir, the keywords related to thesis should be shown to the student like a tree structure with branches and so on..
+So the given IEEEKeywords(included in sourcecode files) were ordered levelwise by preprocessing the PDF file(include in sourcecode files) to convert into standard sql statements so that they are inserted into the database(app_ieeekeyword table) by the user.
+
 Finally, we thank [Stack Overflow](http://stackoverflow.com) for helping us to solve all our problems during the development of the project. And we also suggest the developers using the source code can use StackOverflow to get their problems solved.
