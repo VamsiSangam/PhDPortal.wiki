@@ -64,8 +64,9 @@ As said by Pavan sir, the keywords related to thesis should be shown to the stud
 
 So the given IEEEKeywords(included in sourcecode files) were ordered levelwise by preprocessing the PDF file(include in sourcecode files) to convert into standard sql statements so that they are inserted into the database(app_ieeekeyword table) by the user.
 
-i.e., taxonomy_v101 KEYWORDS IEEE.pdf file is converted to IEEEKeywords.txt by preprocessing
-      IEEEKeywords.txt is converted to sql statements and stored in SqlCommands_To_Insert_Keywords_Levelwise.txt file
+i.e., taxonomy_v101 KEYWORDS IEEE.pdf file is converted to IEEEKeywords.txt by preprocessing.
+      IEEEKeywords.txt is converted to sql statements and stored in SqlCommands_To_Insert_Keywords_Levelwise.txt file.
+      User need to execute these commands compulsory as per application logic.
 
 
 Finally, we thank [Stack Overflow](http://stackoverflow.com) for helping us to solve all our problems during the development of the project. And we also suggest the developers using the source code can use StackOverflow to get their problems solved.
